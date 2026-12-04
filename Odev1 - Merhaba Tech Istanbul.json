@@ -1,0 +1,71 @@
+{
+  "name": "Odev1 - Merhaba Tech Istanbul",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -544,
+        -64
+      ],
+      "id": "8400d498-0a81-42da-9b58-4136613d779c",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "b6d70a2b-58ba-41ec-a558-baa87e994eec",
+              "name": "message",
+              "value": "Merhaba Tech Istanbul!",
+              "type": "string"
+            },
+            {
+              "id": "525c62f2-93a6-4be1-88bd-5a1495e2e7f4",
+              "name": "student",
+              "value": "Adın Soyadın",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -320,
+        -64
+      ],
+      "id": "de64ccc4-54fe-41d6-bbe3-2860d687e6ab",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "585ca44b-858b-4baf-a7fd-8aa4ebc25dcc",
+  "meta": {
+    "instanceId": "3de1606a4fc8c04f863f3d655ead9e95206b3b451de555fb6aef8f992e1d36ea"
+  },
+  "nodeGroups": [],
+  "id": "2zyFKBSJfHpjjE9N",
+  "tags": []
+}
